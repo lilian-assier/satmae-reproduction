@@ -2,7 +2,6 @@
 
 Reproduction and extension of *SatMAE* (NeurIPS 2022): self-supervised pre-training on satellite imagery.
  
-> **Status:** work in progress.
 
 ## Overview
 Labelled satellite data is expensive, while unlabelled imagery is plentiful. SatMAE adapts the Masked Autoencoder (MAE) to temporal and multi-spectral satellite images: part of the input is hidden and the model learns to reconstruct it.
