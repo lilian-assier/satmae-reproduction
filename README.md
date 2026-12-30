@@ -48,7 +48,7 @@ jupyter notebook notebooks/satmae_project.ipynb
 ## Credits and AI usage
 - **My contributions:** TODO
 - **External code and models:** TODO
-- **AI assistance:** Claude (Anthropic), used to understand MAE and positional encoding, discuss extension ideas and draft the repository template.
+- **AI assistance:** Claude (Anthropic), used to deeper understanding of MAE, discuss extension ideas and draft the repository template.
   
 ## Reference
 Cong et al., "SatMAE: Pre-training Transformers for Temporal and
